@@ -1,6 +1,6 @@
 Willkommen im Canreal Server-Wiki!
 
-Dieses Wiki ist für den privaten, gewhitelisteten Minecraft-Server von Canreal gedacht. Hier findet ihr nützliche Informationen, Befehle, Funktionen und Anleitungen in Bezug auf den Server.
+Dieses Wiki ist für den privaten, gewhitelisteten Minecraft-Server von Canreal gedacht. Hier findet ihr nützliche Informationen, Befehle, Funktionen und Anleitungen in Bezug auf den Server. Bitte achte darauf, dass du das [Resource Pack](https://github.com/canreal/ServerWiki/wiki/Resource-Pack) nutzt, wenn du auf dem Server spielst.
 
 # Links
 - Server-IP: canreal.net
