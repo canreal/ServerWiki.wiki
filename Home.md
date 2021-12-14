@@ -5,6 +5,7 @@ Dieses Wiki ist für den privaten, gewhitelisteten Minecraft-Server von Canreal 
 # Links
 - Server-IP: canreal.net
 - [Map](https://map.canreal.net)
+- [Statistiken](https://canreal.net/stats)
 - [Serverspende](https://canreal.craftingstore.net/)
 # Spenden
 Falls du auf der Whitelist stehst und mir helfen möchtest die Kosten für den Server zu tragen, kannst du jederzeit eine [Spende](https://canreal.craftingstore.net) tätigen. 
