@@ -9,4 +9,4 @@ Dieses Wiki ist für den privaten, gewhitelisteten Minecraft-Server von Canreal 
 # Spenden
 Falls du auf der Whitelist stehst und mir helfen möchtest die Kosten für den Server zu tragen, kannst du jederzeit eine [Spende](https://canreal.craftingstore.net) tätigen. 
 # Befehle
-Wenn du näheres zu Befehlen wissen möchtest, solltest du auf der entsprechenden Seite nachschauen, welche Befehle möglich sind.
+Wenn du näheres zu Befehlen wissen möchtest, solltest du auf der [entsprechenden Seite](https://github.com/canreal/ServerWiki/wiki/Befehle) nachschauen, welche Befehle möglich sind.
